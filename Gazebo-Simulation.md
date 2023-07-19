@@ -1,16 +1,19 @@
 The goal of this project is to program a robot equipped with various sensors to accurately determine its current position after movement. The position estimation will be based only on the data collected from the sensors. For this purpose, we are using the simulation program Gazebo and ROS (Robot Operating System).
 
-###  Gazebo  and ROS
+##  Gazebo  and ROS
 
 Gazebo is a 3D simulator that utilizes different physics engines such as ODE and OpenGL rendering, often used in combination with ROS. It provides realistic rendering of environments and allows sensor modeling, including laser rangefinders and cameras. The combination of ROS and Gazebo enables realistic robotics simulation and simplifies the development and testing of robotic applications.
 
-To collect suitable data for our experiment, a robot with ROS was created, equipped with appropriate sensors and a camera. This robot is placed in Gazebo within a custom-designed room containing different surfaces and obstacles, and it moves in a straight line through the room. The data collected during this process is then used for position estimation. To simulate different surfaces, the floor of the room is made up of square tiles, each with different friction properties.
+To collect suitable data for our experiment, a robot with ROS was created, equipped with appropriate sensors like IMU, Lidar and a camera. 
+*  IMU (Inertial Measurement Unit):
 
-### .sdf files:
+This robot is placed in Gazebo within a custom-designed room containing different surfaces and obstacles, and it moves in a straight line through the room. The data collected during this process is then used for position estimation. To simulate different surfaces, the floor of the room is made up of square tiles, each with different friction properties.
+
+## .sdf files:
 
 Gazebo uses .sdf files for creating these worlds. These are XML-based files that define the world environment, robot properties, and plugins to load. They describe models, physical properties, sensors, and actuators for simulation.
 
-### Docker Container
+## Docker Container
 
 Gazebo is a Linux-based program, which means that a computer with the Linux operating system is required to start a simulation and generate data. To enable simulation on a Windows operating system, a Docker container is used.
 
