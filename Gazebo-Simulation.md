@@ -1,19 +1,27 @@
+### Goal
 The goal of this project is to program a robot equipped with various sensors to accurately determine its current position after movement. The position estimation will be based only on the data collected from the sensors. For this purpose, we are using the simulation program Gazebo and ROS (Robot Operating System).
 
-##  Gazebo  and ROS
+#  Gazebo  and ROS
 
 Gazebo is a 3D simulator that utilizes different physics engines such as ODE and OpenGL rendering, often used in combination with ROS. It provides realistic rendering of environments and allows sensor modeling, including laser rangefinders and cameras. The combination of ROS and Gazebo enables realistic robotics simulation and simplifies the development and testing of robotic applications.
 
 To collect suitable data for our experiment, a robot with ROS was created, equipped with appropriate sensors like IMU, Lidar and a camera. 
-*  IMU (Inertial Measurement Unit):
+*  **IMU (Inertial Measurement Unit)**:
+An IMU is a sensor that typically consists of an accelerometer, gyroscope, and magnetometer. It is used to measure the orientation, motion, and position of an object in space. The accelerometer measures linear acceleration, the gyroscope measures angular velocity, and the magnetometer measures the magnetic field. IMUs are commonly used in motion tracking systems to provide precise motion sensing and control.
+
+* **Lidar (Light Detection and Ranging)**:
+Lidar is a sensor that uses laser light pulses to measure the distance to objects in the environment. It creates a 3D point cloud image of the surroundings, providing accurate spatial information. Lidar is widely used in autonomous vehicles, robotics, and mapping systems for obstacle detection, navigation, and environmental mapping. It enables high-resolution perception of the surrounding objects and terrain.
+
+* **Camera**:
+A camera captures visual information by capturing images or videos. It is a widely used sensor for computer vision tasks and perception in robotics. Cameras can be used for object recognition, image analysis, motion tracking, and much more. They provide rich visual data that can be processed to understand the environment, detect objects, and enable visual-based navigation. Cameras come in various types, including RGB cameras, depth cameras, and stereo cameras.
 
 This robot is placed in Gazebo within a custom-designed room containing different surfaces and obstacles, and it moves in a straight line through the room. The data collected during this process is then used for position estimation. To simulate different surfaces, the floor of the room is made up of square tiles, each with different friction properties.
 
-## .sdf files:
+### .sdf files:
 
 Gazebo uses .sdf files for creating these worlds. These are XML-based files that define the world environment, robot properties, and plugins to load. They describe models, physical properties, sensors, and actuators for simulation.
 
-## Docker Container
+### Docker Container
 
 Gazebo is a Linux-based program, which means that a computer with the Linux operating system is required to start a simulation and generate data. To enable simulation on a Windows operating system, a Docker container is used.
 
