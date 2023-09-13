@@ -19,7 +19,7 @@ A template can contain one or more components for the simulation, written in the
 These keywords are then replaced by the generator, either with specific strings, or the content of entire files.
 Using this approach, the position of objects, as well as disturbances, are generated with random variations each time a new world is created.
 
-The building blocks of the generated world are the ground plate, with objects to be placed on. For simplicity we chose only cylinders of various thickness and height, with three different colors. As Robot we used a simple four wheel robot, which is driving along the middle axis along the ground plane.  The robot template was downloaded from the internet and was supplemented with the sensors. The video of the final version is
+ 
 
 ## Data Collector
 
