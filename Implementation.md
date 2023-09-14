@@ -20,7 +20,7 @@ These keywords are then replaced by the generator, either with specific strings,
 Using this approach, the position of objects, as well as disturbances, are generated with random variations each time a new world is created.
 
 One instance of such a created world is shown below. 
-
+![Generated World Sceen - Robot](https://github.com/xRetry/robocop/blob/main/gazebo_generated/screencapture/Robot_sceene_2.png)
 
 
 The created world consists of a ground-plane, upon which various objects are placed. The 'saloon' at the beginning of the drive way for the robot is always kept in the same place, the location, size and colors of the cylinders are randomly altered between the different realizations. Same applies for the smoke emitters, with its location randomly set. The robot itself is a simple 4 wheel robot, which was supplemented with sensors, providing data.
