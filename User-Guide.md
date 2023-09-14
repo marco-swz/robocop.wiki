@@ -7,7 +7,7 @@
 2. Step 2
 
 
-## Using the Repository as is
+## Using the Repository
 
 
 ## Explanation of parts and variables:
