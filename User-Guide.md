@@ -20,10 +20,9 @@
 
 3. adding the placeholder and path to the "generate_objects" function in "world_generation.py" under "/src/data_generation" as well as the "__main__" function
 
-* ### **Finding models:**
+* ### **Robot modification:**
 
-To find alternatives models for the robot or other supporting elements [Gazebo Fuel](https://app.gazebosim.org/dashboard) is probably the best                               source available.
-
+The robot in the simulation can be modified via the "robot_stacked_drive.sdf" file under "/gazebo_templates". The section containing the sensors is marked by two comments, namely "SENSORS START" and "SENSORS END". The robot control is located at the very bottom of the file
 
 * ### **Fogemitter:**
 
@@ -36,4 +35,10 @@ LIFETIME: how long does a particle last -> how much place will the smoke inhabit
 MESHPATHF: path to fog.png  -> fog.png if in same folder
 
 MESHPATHFC: path to fogcolors.png 
+
+
+* ### **Finding models:**
+
+To find alternatives models for the robot or other supporting elements [Gazebo Fuel](https://app.gazebosim.org/dashboard) is probably the best                               source available.
+
 
