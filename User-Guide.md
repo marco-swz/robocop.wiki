@@ -12,7 +12,7 @@
 
 ## Explanation of parts and variables:
 
-* **Removing and Adding Variables:**
+* ### **Removing and Adding Variables:**
 
 1. .sdf files need to be placed in /gazebo_templates and a placeholder in "main_base.sdf"
 
@@ -20,12 +20,12 @@
 
 3. adding the placeholder and path to the "generate_objects" function in "world_generation.py" under "/src/data_generation" as well as the "__main__" function
 
-* **Finding models:**
+* ### **Finding models:**
 
    To find alternatives models for the robot or other supporting elements [Gazebo Fuel](https://app.gazebosim.org/dashboard) is probably the best                               source available.
 
 
-* **Fogemitter:**
+* ### **Fogemitter:**
 
        ORIGIN: Where is the emitter placed
 
