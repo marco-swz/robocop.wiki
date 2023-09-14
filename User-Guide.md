@@ -20,6 +20,11 @@
 
 3. adding the placeholder and path to the "generate_objects" function in "world_generation.py" under "/src/data_generation" as well as the "__main__" function
 
+* **Finding models:**
+
+   To find alternatives models for the robot or other supporting elements [Gazebo Fuel](https://app.gazebosim.org/dashboard) is probably the best                               source available.
+
+
 * **Fogemitter:**
 
        ORIGIN: Where is the emitter placed
