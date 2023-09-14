@@ -22,7 +22,7 @@
 
 * ### **Finding models:**
 
-   To find alternatives models for the robot or other supporting elements [Gazebo Fuel](https://app.gazebosim.org/dashboard) is probably the best                               source available.
+To find alternatives models for the robot or other supporting elements [Gazebo Fuel](https://app.gazebosim.org/dashboard) is probably the best                               source available.
 
 
 * ### **Fogemitter:**
