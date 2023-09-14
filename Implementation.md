@@ -27,8 +27,7 @@ The created world consists of a ground-plane, upon which various objects are pla
 
 A short video sequence showing the moving robot and smoke being generated can be viewed [here](https://github.com/xRetry/robocop/blob/main/gazebo_generated/screencapture/moving_robot.webm).
 
-Previous attempts for world  generation involved a more ambitious approach, which was to cover the ground-plane with tiles, each of them having distinctly different friction coefficients, which would affect the path of the robot. However this attempt had to be aborted, as the physics of the simulation could not be sufficiently controlled, providing completely unreal results as shown in the [video](gazebo_generated/screencapture/unwanted Physics.webm).
-
+Previous attempts for world  generation involved a more ambitious approach, which was to cover the ground-plane with tiles, each of them having distinctly different friction coefficients, which would affect the path of the robot. However this attempt had to be aborted, as the physics of the simulation could not be sufficiently controlled, providing completely unreal results as shown in the [video](https://github.com/xRetry/robocop/blob/main/gazebo_generated/screencapture/unwanted%20Physics.webm).
 ## Data Collector
 
 The data collector records the sensor data from the simulated robot.
