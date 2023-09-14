@@ -27,7 +27,7 @@ A Docker container is an isolated and portable environment that contains an appl
 
 By using a Docker container it is possible to run Linux on a Windows machine using the already meantioned containerization technologies. First, a Dockerfile is written, which defines all the programs needed in this container. In this case, Linux with Gazebo, ROS, and other necessary programs to run the simulation. From this Dockerfile, a Docker image is created. This image is then used to start the Docker container and subsequently run Gazebo. This allows starting and running simulations with .sdf files if Docker Desktop is installed on the machine. It utilizes the headless version of Gazebo, saving computational resources, as no graphical interface of Gazebo itself is used.
 
-###Gazebo vs Isaac Sim
+### Gazebo vs Isaac Sim
 
 The project was started in [Isaac Sim](https://docs.omniverse.nvidia.com/isaacsim/latest/overview.html).
 
