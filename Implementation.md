@@ -25,6 +25,8 @@ One instance of such a created world is shown below.
 
 The created world consists of a ground-plane, upon which various objects are placed. The 'saloon' at the beginning of the drive way for the robot is always kept in the same place, the location, size and colors of the cylinders are randomly altered between the different realizations. Same applies for the smoke emitters, with its location randomly set. The robot itself is a simple 4 wheel robot, which was supplemented with sensors, providing data.
 
+A short video sequence showing the moving robot and smoke being generated can be viewed [here](https://github.com/xRetry/robocop/blob/main/gazebo_generated/screencapture/moving_robot.webm).
+
 Previous attempts for world  generation involved a more ambitious approach, which was to cover the ground-plane with tiles, each of them having distinctly different friction coefficients, which would affect the path of the robot. However this attempt had to be aborted, as the physics of the simulation could not be sufficiently controlled, providing completely unreal results as shown in video
 
 ## Data Collector
