@@ -1,5 +1,3 @@
-### Goal
-The goal of this project is to program a robot equipped with various sensors to accurately determine its current position after movement. The position estimation will be based only on the data collected from the sensors. For this purpose, we are using the simulation program Gazebo and ROS (Robot Operating System).
 
 #  Gazebo  and ROS
 
@@ -28,3 +26,9 @@ Gazebo is a Linux-based program, which means that a computer with the Linux oper
 A Docker container is an isolated and portable environment that contains an application and all its dependencies. Containers allow applications to run consistently and securely on different systems, regardless of the specific configurations and operating systems of the host machines. Docker containers leverage containerization technologies to isolate resources and processes, improving the efficiency, portability, and scalability of applications.
 
 By using a Docker container it is possible to run Linux on a Windows machine using the already meantioned containerization technologies. First, a Dockerfile is written, which defines all the programs needed in this container. In this case, Linux with Gazebo, ROS, and other necessary programs to run the simulation. From this Dockerfile, a Docker image is created. This image is then used to start the Docker container and subsequently run Gazebo. This allows starting and running simulations with .sdf files if Docker Desktop is installed on the machine. It utilizes the headless version of Gazebo, saving computational resources, as no graphical interface of Gazebo itself is used.
+
+###Gazebo vs Isaac Sim
+
+The project was started in [Isaac Sim](https://docs.omniverse.nvidia.com/isaacsim/latest/overview.html).
+
+But due to Isaac being significantly more demanding on the private machines and a few problems with the available Virtual Machine as well as better available supporting resources for Gazebo we decided to change the simulation software. Due to a problem and reset of the VM the majority of this early work was unfortunately destroyed.
