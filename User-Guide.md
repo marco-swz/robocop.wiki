@@ -1,17 +1,14 @@
 
 ## Requirements**
 
--Gazebo Fortress Ignition
--ROS2 Humble Hawksbill
--Python3
+* Gazebo Fortress Ignition
+* ROS2 Humble Hawksbill
+* Python3
 
 **Docker Setup - needed for Windows
 
 
 
-* **Steps**
-1. Step 1
-2. Step 2
 
 
 ## Using the Repository
