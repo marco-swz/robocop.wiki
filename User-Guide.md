@@ -10,6 +10,7 @@ Setup tested for Ubuntu 22.04
 
 
 ## Modifying the simulation:
+The repository allows to easily modify following aspects of the simulation.
 
 ### **World modification:**
 
