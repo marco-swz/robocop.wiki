@@ -5,7 +5,7 @@
 * ROS2 Humble Hawksbill
 * Python3
 
-System tested on Ubuntu 22.04
+Setup tested for Ubuntu 22.04
 
 ## Docker Setup - needed for Windows
 
