@@ -1,6 +1,14 @@
-## Docker Setup
+
 
 * **Requirements**
+
+-Gazebo Fortress Ignition
+-ROS2 Humble Hawksbill
+-Python3
+
+**Docker Setup - needed for Windows
+
+
 
 * **Steps**
 1. Step 1
