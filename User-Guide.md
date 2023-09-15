@@ -1,11 +1,13 @@
 
-## Requirements**
+## Requirements
 
 * Gazebo Fortress Ignition
 * ROS2 Humble Hawksbill
 * Python3
 
-**Docker Setup - needed for Windows
+System tested on Ubuntu 22.04
+
+## Docker Setup - needed for Windows
 
 
 
