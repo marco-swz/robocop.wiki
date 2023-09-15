@@ -1,8 +1,8 @@
 
 ## Requirements
 
-* Gazebo Fortress Ignition
-* ROS2 Humble Hawksbill
+* [Gazebo Fortress Ignition](https://staging.gazebosim.org/docs/fortress/install)
+* [ROS2 Humble Hawksbill](https://docs.ros.org/en/humble/Installation.html)
 * Python 3.10
 
 Setup tested for Ubuntu 22.04
