@@ -1,7 +1,15 @@
 
-###  Gazebo 
+#  Gazebo 
+
+
 
 Gazebo is a 3D simulator that utilizes different physics engines such as ODE and OpenGL rendering, often used in combination with ROS. It provides realistic rendering of environments and allows sensor modeling, including laser rangefinders and cameras. The combination of ROS and Gazebo enables realistic robotics simulation and simplifies the development and testing of robotic applications.
+
+## .sdf files
+
+Gazebo uses .sdf files for creating these worlds. These are XML-based files that define the world environment, robot properties, and plugins to load. They describe models, physical properties, sensors, and actuators for simulation.
+
+## Sensors
 
 To collect suitable data for our experiment, a robot with ROS was created, equipped with appropriate sensors like IMU, Lidar and a camera. 
 *  **IMU (Inertial Measurement Unit) eventuell zu Implementation**:
@@ -15,11 +23,12 @@ A camera captures visual information by capturing images or videos. It is a wide
 
 This robot is placed in Gazebo within a custom-designed room containing different surfaces and obstacles, and it moves in a straight line through the room. The data collected during this process is then used for position estimation. To simulate different surfaces, the floor of the room is made up of square tiles, each with different friction properties.
 
-### ROS
 
-### .sdf files:
 
-Gazebo uses .sdf files for creating these worlds. These are XML-based files that define the world environment, robot properties, and plugins to load. They describe models, physical properties, sensors, and actuators for simulation.
+
+# ROS
+
+
 
 ## Docker Container
 
