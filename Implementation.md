@@ -8,24 +8,55 @@ Each time a new simulation is executed, the world generator is used to create a 
 The data collector is responsible for controlling the robot and collecting the sensor data.
 Important signals between the executor and the data collector are shared using the event channel.
 
+_**TODO(marco)**: Add diagram_
+
 ## World Generator
 
 The world generator is responsible for creating a `.sdf`, which defines the robot and world as a whole.
 This file is then executed by the simulation executor.
 In a general sense, a world generator is defined as an iterator, which returns the path of the `.sdf` file as string.
 
+```python
+# Signature of a custom world generator
+class CustomWorldGenerator:
+    def __iter__(self) -> Iterator[str]:
+        ...
+
+    def __next__(self) -> str:
+        ...
+```
+
 The specific world generator for this project is implemented with the usage of templates in mind.
 A template can contain one or more components for the simulation, written in the standard `.sdf` syntax and with the addition of special keywords.
-These keywords are then replaced by the generator, either with specific strings, or the content of entire files.
+In each template, the keywords are replaced by the generator, either with a predefined string, or the content of another file.
 Using this approach, the position of objects, as well as disturbances, are generated with random variations each time a new world is created.
 
-One instance of such a created world is shown below. 
+```python
+# Usage example of the implemented world generator
+gen = WorldGen(
+    main_file="gazebo_templates/main_base.sdf",
+    output_path="gazebo_generated/generated_world.sdf",
+    replace_map={
+        "[[STEP_SIZE]]": str(0.1),
+        "[[TILES]]": "",
+        "[[CYLINDERS]]": lambda: generate_objects("gazebo_templates/cylinder_base.sdf"),
+        "[[ROBOT]]": lambda: read_file("gazebo_templates/robot_stacked_drive.sdf"),
+        "[[SMOKE]]": lambda: generate_smoke("gazebo_templates/fogemitter.sdf"),
+    }
+)
+        
+world_file = next(gen)
+```
+
+One instance of such a created world is shown below:
+
 ![Generated World Sceen - Robot](https://github.com/xRetry/robocop/blob/main/gazebo_generated/screencapture/Robot_sceene_2.png)
 
-
-The created world consists of a ground-plane, upon which various objects are placed. The 'saloon' at the beginning of the drive way for the robot is always kept in the same place, the location, size and colors of the cylinders are randomly altered between the different realizations. Same applies for the smoke emitters, with its location randomly set. The robot itself is a simple 4 wheel robot, which was supplemented with sensors, providing data.
+The world consists of a ground-plane, upon which various objects are placed. The 'saloon' at the beginning of the drive way for the robot is always kept in the same place, the location, size and colors of the cylinders are randomly altered between the different realizations. Same applies for the smoke emitters, with its location randomly set. The robot itself is a simple 4 wheel robot, which was supplemented with sensors, providing data.
 
 A short video sequence showing the moving robot and smoke being generated can be viewed [here](https://github.com/xRetry/robocop/blob/main/gazebo_generated/screencapture/moving_robot.webm).
+
+_**TODO(marco)**: Convert video to `.gif`_
 
 Previous attempts for world  generation involved a more ambitious approach, which was to cover the ground-plane with tiles, each of them having distinctly different friction coefficients, which would affect the path of the robot. However this attempt had to be aborted, as the physics of the simulation could not be sufficiently controlled, providing completely unreal results as shown in the [video](https://github.com/xRetry/robocop/blob/main/gazebo_generated/screencapture/unwanted%20Physics.webm).
 ## Data Collector
@@ -36,10 +67,41 @@ In the code, it is defined as an abstract class, which is used as the baseline f
 The data collector instance is passed to the executor during its initialization.
 This way, the specific implementation can be easily changed, while also guaranteeing a common interface for the executor.
 
+```python
+# The definition of an abstract data collector
+class Collector(abc.ABC):
+    """An abstract definition of a data collector."""
+
+    @abc.abstractmethod
+    def start(self, event_channel: EventChannel) -> None:
+        pass
+```
+
 ### ROS Collector
 
 The ROS collector is a concrete implementation of a data collector.
 It uses a ROS2 node in combination with a ROS bridge to communicate with the simulated robot.
+
+```python
+# Main execution logic of the implemented ROS data collector
+class RosCollector(Collector):
+    # Some code here
+
+    def start(self, event_channel):
+        bridge_thread = Thread(target=self._run_bridge, daemon=True)
+        bridge_thread.start()
+
+        while not event_channel.shutdown():
+            event_channel.collector_ready()
+
+            while not event_channel.sim_done():
+                self.executor.spin_once()
+
+            self.save_data()
+        self.stop()
+
+    # More code here
+```
 
 #### ROS2 Node
 
@@ -74,3 +136,15 @@ The simulation executor acts as the overall control unit.
 It orchestrates the interaction between the previously described components and hides the complexity to do so.
 Since the data collector and the simulation have to run in parallel, they are executed in separate threads.
 Furthermore, an event channel is set up to enable communication between both threads.
+
+```python
+# Usage example of the simulation executor
+executor = SimExecutor(
+    world_gen=world_gen,
+    collector=ros_collector,
+    num_sims=3,
+    tep_size=step_size,
+    duration_sec=3
+)
+executor.run()
+```
