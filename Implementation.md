@@ -8,7 +8,9 @@ Each time a new simulation is executed, the world generator is used to create a 
 The data collector is responsible for controlling the robot and collecting the sensor data.
 Important signals between the executor and the data collector are shared using the event channel.
 
-_**TODO(marco)**: Add diagram_
+<p align="left">
+    <img src="https://github.com/xRetry/robocop/blob/main/wiki/overview.png" alt="drawing" width="700"/>
+</p>
 
 ## World Generator
 
@@ -50,15 +52,18 @@ world_file = next(gen)
 
 One instance of such a created world is shown below:
 
-![Generated World Sceen - Robot](https://github.com/xRetry/robocop/blob/main/gazebo_generated/screencapture/Robot_sceene_2.png)
+<img src="https://github.com/xRetry/robocop/blob/main/wiki/Robot_sceene_2.png" alt="drawing" width="700"/>
 
 The world consists of a ground-plane, upon which various objects are placed. The 'saloon' at the beginning of the drive way for the robot is always kept in the same place, the location, size and colors of the cylinders are randomly altered between the different realizations. Same applies for the smoke emitters, with its location randomly set. The robot itself is a simple 4 wheel robot, which was supplemented with sensors, providing data.
 
-A short video sequence showing the moving robot and smoke being generated can be viewed [here](https://github.com/xRetry/robocop/blob/main/gazebo_generated/screencapture/moving_robot.webm).
+A short video sequence showing the moving robot and smoke being generated can be viewed here:
 
-_**TODO(marco)**: Convert video to `.gif`_
+<img src="https://github.com/xRetry/robocop/blob/main/wiki/sim.gif" alt="drawing" width="500"/>
 
-Previous attempts for world  generation involved a more ambitious approach, which was to cover the ground-plane with tiles, each of them having distinctly different friction coefficients, which would affect the path of the robot. However this attempt had to be aborted, as the physics of the simulation could not be sufficiently controlled, providing completely unreal results as shown in the [video](https://github.com/xRetry/robocop/blob/main/gazebo_generated/screencapture/unwanted%20Physics.webm).
+Previous attempts for world generation involved a more ambitious approach, which was to cover the ground-plane with tiles, each of them having distinctly different friction coefficients, which would affect the path of the robot. However, this attempt had to be aborted, as the physics of the simulation could not be sufficiently controlled, providing completely unreal results as shown in the video:
+
+<img src="https://github.com/xRetry/robocop/blob/main/wiki/sim_plates.gif" alt="drawing" width="500"/>
+
 ## Data Collector
 
 The data collector records the sensor data from the simulated robot.
