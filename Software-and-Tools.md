@@ -47,10 +47,8 @@ By using a Docker container it is possible to run Linux on a Windows machine usi
 
 # Isaac Sim
 
-Isaac Sim, developed by NVIDIA, is a 3D simulator designed for robotics and artificial intelligence (AI) research and development. It provides a high-fidelity virtual environment for simulating robots, their sensors, and their interactions with the surrounding world. Isaac Sim is part of the larger NVIDIA Isaac platform, which aims to accelerate the development and deployment of AI-powered robots.
+[Isaac Sim](https://docs.omniverse.nvidia.com/isaacsim/latest/overview.html), developed by NVIDIA, is a 3D simulator designed for robotics and artificial intelligence (AI) research and development. It provides a high-fidelity virtual environment for simulating robots, their sensors, and their interactions with the surrounding world. Isaac Sim is part of the larger NVIDIA Isaac platform, which aims to accelerate the development and deployment of AI-powered robots.
 
 ## Gazebo vs Isaac Sim
 
-The project was started in [Isaac Sim](https://docs.omniverse.nvidia.com/isaacsim/latest/overview.html).
-
-But due to Isaac being significantly more demanding on the private machines and a few problems with the available Virtual Machine as well as better available supporting resources for Gazebo we decided to change the simulation software. Due to a problem and reset of the VM the majority of this early work was unfortunately destroyed.
+The project was started in Issac Sim but due to Isaac being significantly more demanding on the private machines and a few problems with the available Virtual Machine as well as better available supporting resources for Gazebo we decided to change the simulation software. Due to a problem and reset of the VM the majority of this early work was unfortunately destroyed.
