@@ -11,7 +11,7 @@ Setup tested for Ubuntu 22.04
 ## How to use the simulation:
 * Clone the repository to your local machine
 * Open a Terminal/CMD and cd into the folder
-* On linux you can execute the ".sh" files while on windows you need to copy the code from them
+* On linux execute the".sh" files on Windows use the respective ".bat"
 * To build the docker image execute the docker_build.sh
 * "docker images ls" will show all images and their respective ids
 * To create a docker image execute docker_run.sh (if you encounter an error on Windows replace ".:/ws" with "${PWD}/:/ws")
