@@ -25,13 +25,15 @@ The project allows easy modification of various aspects of the simulation.
 
 ### World modification
 
-1. `.sdf` files need to be placed in `/gazebo_templates`
+1. `.sdf` files and templates need to be placed in `gazebo_templates/`
 
 2. The main template file is called `main_base.sdf`
 
-2. Necessary textures and meshes are to be placed in `/gazebo_generated` (with the correct path according to the `.sdf` files)
+2. Necessary textures and meshes are to be placed in `gazebo_generated/` (with the correct path according to the `.sdf` files)
 
-3. Adding the placeholder and path to the `generate_objects` function in `world_generation.py` under `/src/data_generation` as well as the `__main__` function
+4. The main template file and other templates need to be specified in the python code in the file `src/data_generation/main.py`.
+The `WordGen` replaces all placeholders in the templates with the provided strings or files.
+The final `.sdf` file defining the whole simulation is placed in `gazebo_generated/`.
 
 ### Robot modification
 
@@ -50,7 +52,6 @@ The following parameters can be modified:
 `MESHPATHF`: Path to `fog.png` -> `fog.png` if in same folder
 
 `MESHPATHFC`: Path to `fogcolors.png` 
-
 
 ### Further References and Models
 
