@@ -16,7 +16,7 @@ Setup tested for Ubuntu 22.04
 * "docker images ls" will show all images and their respective ids
 * To create a docker image execute docker_run.sh
 * "docker ps" will show you the container id
-* To open a second Terminal in the running docker image execute "docker exec -it <container> bash"
+* To open a second Terminal in the running docker image execute "docker exec -it [container] bash"
 * To use gazebo to create data run "src/data_generation/main.py"
 
 
