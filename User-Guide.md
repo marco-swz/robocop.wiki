@@ -13,9 +13,9 @@ Setup tested for Ubuntu 22.04
 * Open a Terminal/CMD and cd into the folder
 * On linux you can execute the ".sh" files while on windows you need to copy the code from them
 * To build the docker image execute the docker_build.sh
-* "docker ps" will show you the container id
-* To create a docker image execute docker_run.sh
 * "docker images ls" will show all images and their respective ids
+* To create a docker image execute docker_run.sh
+* "docker ps" will show you the container id
 * To open a second Terminal in the running docker image execute "docker exec -it <container> bash"
 * To use gazebo to create data run "src/data_generation/main.py"
 
