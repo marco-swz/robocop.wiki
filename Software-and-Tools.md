@@ -8,12 +8,6 @@ Gazebo, a versatile 3D simulator, is a cornerstone of modern robotics developmen
 This simulator provides a crucial platform for robotics research and prototyping by enabling developers to create, test, and refine robotic systems in a controlled virtual environment. It plays a pivotal role in assessing algorithm performance, fine-tuning control strategies, and experimenting with sensor simulations—all without the need for physical hardware.
 
 
-## .sdf files
-
-SDF, which stands for "Simulation Description Format," is a file format used primarily in robotics and physics-based simulations. SDF files are used to define the properties, configurations, and environments of objects, robots, and other elements within a simulation.
-
-SDF files are typically used alongside simulation software like Gazebo, which reads and interprets the information within these files to create and run realistic simulations. The use of SDF files streamlines the process of defining and configuring complex simulations, making it easier for researchers and developers to work with virtual robotic environments and test their algorithms and control strategies before deploying them to physical robots.
-
 ## Used Sensors
 
 To collect suitable data for our experiment, a robot with ROS was created, equipped with appropriate sensors like IMU, Lidar and a camera. 
@@ -28,6 +22,11 @@ A camera captures visual information by capturing images or videos. It is a wide
 
 This robot is placed in Gazebo within a custom-designed room containing different surfaces and obstacles, and it moves in a straight line through the room. The data collected during this process is then used for position estimation. To simulate different surfaces, the floor of the room is made up of square tiles, each with different friction properties.
 
+# .sdf files
+
+SDF, which stands for "Simulation Description Format," is a file format used primarily in robotics and physics-based simulations. SDF files are used to define the properties, configurations, and environments of objects, robots, and other elements within a simulation.
+
+SDF files are typically used alongside simulation software like Gazebo, which reads and interprets the information within these files to create and run realistic simulations. The use of SDF files streamlines the process of defining and configuring complex simulations, making it easier for researchers and developers to work with virtual robotic environments and test their algorithms and control strategies before deploying them to physical robots.
 
 
 
