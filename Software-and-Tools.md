@@ -45,7 +45,9 @@ A Docker container is an isolated and portable environment that contains an appl
 
 By using a Docker container it is possible to run Linux on a Windows machine using the already meantioned containerization technologies. First, a Dockerfile is written, which defines all the programs needed in this container. In this case, Linux with Gazebo, ROS, and other necessary programs to run the simulation. From this Dockerfile, a Docker image is created. This image is then used to start the Docker container and subsequently run Gazebo. This allows starting and running simulations with .sdf files if Docker Desktop is installed on the machine. It utilizes the headless version of Gazebo, saving computational resources, as no graphical interface of Gazebo itself is used.
 
-## Isaac Sim
+# Isaac Sim
+
+Isaac Sim, developed by NVIDIA, is a 3D simulator designed for robotics and artificial intelligence (AI) research and development. It provides a high-fidelity virtual environment for simulating robots, their sensors, and their interactions with the surrounding world. Isaac Sim is part of the larger NVIDIA Isaac platform, which aims to accelerate the development and deployment of AI-powered robots.
 
 ## Gazebo vs Isaac Sim
 
