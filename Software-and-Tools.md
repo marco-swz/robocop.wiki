@@ -10,9 +10,11 @@ This simulator provides a crucial platform for robotics research and prototyping
 
 ## .sdf files
 
-Gazebo uses .sdf files for creating these worlds. These are XML-based files that define the world environment, robot properties, and plugins to load. They describe models, physical properties, sensors, and actuators for simulation.
+SDF, which stands for "Simulation Description Format," is a file format used primarily in robotics and physics-based simulations. SDF files are used to define the properties, configurations, and environments of objects, robots, and other elements within a simulation.
 
-## Sensors
+SDF files are typically used alongside simulation software like Gazebo, which reads and interprets the information within these files to create and run realistic simulations. The use of SDF files streamlines the process of defining and configuring complex simulations, making it easier for researchers and developers to work with virtual robotic environments and test their algorithms and control strategies before deploying them to physical robots.
+
+## Used Sensors
 
 To collect suitable data for our experiment, a robot with ROS was created, equipped with appropriate sensors like IMU, Lidar and a camera. 
 *  **IMU (Inertial Measurement Unit) eventuell zu Implementation**:
