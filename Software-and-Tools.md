@@ -3,7 +3,7 @@
 
 
 
-Gazebo, a versatile 3D simulator, is a cornerstone of modern robotics development. It's known for its compatibility with various physics engines like ODE and its use of OpenGL rendering to create lifelike virtual environments. Gazebo excels at simulating realistic environments and supports sensor modeling, including laser rangefinders and cameras.
+[Gazebo](https://gazebosim.org/home), a versatile 3D simulator, is a cornerstone of modern robotics development. It's known for its compatibility with various physics engines like ODE and its use of OpenGL rendering to create lifelike virtual environments. Gazebo excels at simulating realistic environments and supports sensor modeling, including laser rangefinders and cameras.
 
 This simulator provides a crucial platform for robotics research and prototyping by enabling developers to create, test, and refine robotic systems in a controlled virtual environment. It plays a pivotal role in assessing algorithm performance, fine-tuning control strategies, and experimenting with sensor simulations—all without the need for physical hardware.
 
@@ -24,7 +24,7 @@ This robot is placed in Gazebo within a custom-designed room containing differen
 
 # .sdf files
 
-SDF, which stands for "Simulation Description Format," is a file format used primarily in robotics and physics-based simulations. SDF files are used to define the properties, configurations, and environments of objects, robots, and other elements within a simulation.
+[SDF](https://www.sdfgroup.com/en/), which stands for "Simulation Description Format," is a file format used primarily in robotics and physics-based simulations. SDF files are used to define the properties, configurations, and environments of objects, robots, and other elements within a simulation.
 
 SDF files are typically used alongside simulation software like Gazebo, which reads and interprets the information within these files to create and run realistic simulations. The use of SDF files streamlines the process of defining and configuring complex simulations, making it easier for researchers and developers to work with virtual robotic environments and test their algorithms and control strategies before deploying them to physical robots.
 
@@ -32,16 +32,16 @@ SDF files are typically used alongside simulation software like Gazebo, which re
 
 # ROS
 
-ROS stands for Robot Operating System. It is an open-source framework and middleware platform designed to simplify the development of robot software. Despite its name, ROS is not an actual operating system but rather an operating system abstraction layer that runs on top of a conventional operating system.
+[ROS](https://www.ros.org/) stands for Robot Operating System. It is an open-source framework and middleware platform designed to simplify the development of robot software. Despite its name, ROS is not an actual operating system but rather an operating system abstraction layer that runs on top of a conventional operating system.
 
-ROS 2 is an evolution of the original ROS (Robot Operating System). It was developed to address some of the limitations and challenges faced by the original ROS and to make robot development more robust, scalable, and adaptable to a broader range of applications and hardware platforms.
+[ROS 2](https://github.com/ros2) is an evolution of the original ROS (Robot Operating System). It was developed to address some of the limitations and challenges faced by the original ROS and to make robot development more robust, scalable, and adaptable to a broader range of applications and hardware platforms.
 
 
 # Docker Container
 
 Gazebo is a Linux-based program, which means that a computer with the Linux operating system is required to start a simulation and generate data. To enable simulation on a Windows operating system, a Docker container is used.
 
-A Docker container is an isolated and portable environment that contains an application and all its dependencies. Containers allow applications to run consistently and securely on different systems, regardless of the specific configurations and operating systems of the host machines. Docker containers leverage containerization technologies to isolate resources and processes, improving the efficiency, portability, and scalability of applications.
+A [Docker](https://www.docker.com/) container is an isolated and portable environment that contains an application and all its dependencies. Containers allow applications to run consistently and securely on different systems, regardless of the specific configurations and operating systems of the host machines. Docker containers leverage containerization technologies to isolate resources and processes, improving the efficiency, portability, and scalability of applications.
 
 By using a Docker container it is possible to run Linux on a Windows machine using the already meantioned containerization technologies. First, a Dockerfile is written, which defines all the programs needed in this container. In this case, Linux with Gazebo, ROS, and other necessary programs to run the simulation. From this Dockerfile, a Docker image is created. This image is then used to start the Docker container and subsequently run Gazebo. This allows starting and running simulations with .sdf files if Docker Desktop is installed on the machine. It utilizes the headless version of Gazebo, saving computational resources, as no graphical interface of Gazebo itself is used.
 
