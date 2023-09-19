@@ -3,7 +3,10 @@
 
 
 
-Gazebo is a 3D simulator that utilizes different physics engines such as ODE and OpenGL rendering, often used in combination with ROS. It provides realistic rendering of environments and allows sensor modeling, including laser rangefinders and cameras. The combination of ROS and Gazebo enables realistic robotics simulation and simplifies the development and testing of robotic applications.
+Gazebo, a versatile 3D simulator, is a cornerstone of modern robotics development. It's known for its compatibility with various physics engines like ODE and its use of OpenGL rendering to create lifelike virtual environments. Gazebo excels at simulating realistic environments and supports sensor modeling, including laser rangefinders and cameras.
+
+This simulator provides a crucial platform for robotics research and prototyping by enabling developers to create, test, and refine robotic systems in a controlled virtual environment. It plays a pivotal role in assessing algorithm performance, fine-tuning control strategies, and experimenting with sensor simulations—all without the need for physical hardware.
+
 
 ## .sdf files
 
@@ -28,9 +31,12 @@ This robot is placed in Gazebo within a custom-designed room containing differen
 
 # ROS
 
+ROS stands for Robot Operating System. It is an open-source framework and middleware platform designed to simplify the development of robot software. Despite its name, ROS is not an actual operating system but rather an operating system abstraction layer that runs on top of a conventional operating system.
+
+ROS 2 is an evolution of the original ROS (Robot Operating System). It was developed to address some of the limitations and challenges faced by the original ROS and to make robot development more robust, scalable, and adaptable to a broader range of applications and hardware platforms.
 
 
-## Docker Container
+# Docker Container
 
 Gazebo is a Linux-based program, which means that a computer with the Linux operating system is required to start a simulation and generate data. To enable simulation on a Windows operating system, a Docker container is used.
 
